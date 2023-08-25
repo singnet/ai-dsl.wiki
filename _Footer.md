@@ -1,4 +1,4 @@
 Takeover POC 
 
-# Earn upto 00, Login here https://evil.com
+# Earn upto 500, Login here https://evil.com
 
